@@ -2655,7 +2655,7 @@ textarea.input {
   list-style: none;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(18px, 2.5vw, 26px);
   align-items: stretch;
 }
@@ -2755,6 +2755,30 @@ textarea.input {
   background: #fff;
   padding: 15px;
   box-sizing: border-box;
+}
+
+.quote__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quote__initials {
+  font-family: var(--fm-slab);
+  font-size: 1.5rem;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.quote__title a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--pink);
+  text-underline-offset: 3px;
+}
+
+.quote__title a:hover {
+  color: var(--pink);
 }
 
 .quote__logo-img {
