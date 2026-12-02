@@ -98,7 +98,7 @@ export function Testimonials() {
                   )}
                 </div>
                 <figcaption>
-                  <div className="quote__logo">
+                  <div className={["quote__logo", t.logoFill && "quote__logo--fill"].filter(Boolean).join(" ")}>
                     {!t.logo && t.initials && (
                       <span className="quote__initials" aria-hidden="true">
                         {t.initials}
@@ -106,7 +106,13 @@ export function Testimonials() {
                     )}
                     {t.logo && (
                       <div className="quote__logo-img">
-                        <Image src={t.logo} alt="" fill sizes="52px" style={{ objectFit: "contain" }} />
+                        <Image
+                          src={t.logo}
+                          alt=""
+                          fill
+                          sizes={t.logoFill ? "84px" : "52px"}
+                          style={{ objectFit: t.logoFill ? "cover" : "contain" }}
+                        />
                       </div>
                     )}
                   </div>

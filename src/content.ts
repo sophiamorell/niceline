@@ -724,6 +724,7 @@ export const proof = {
       name: "Paddy Keelan",
       title: "Author",
       logo: "/images/clients/paddy-keelan.png",
+      logoFill: true,
       url: "https://paddykeelan.com/",
     },
     {
@@ -745,6 +746,7 @@ export const proof = {
     logo: string | null;
     initials?: string; // shown in the logo circle when there's no logo
     url?: string; // shown after the title as a link to the site
+    logoFill?: boolean; // an app-style icon that fills the circle edge to edge instead of sitting inset
     clamp?: boolean;
   }[],
   status: "final" as CopyStatus,

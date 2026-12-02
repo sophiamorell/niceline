@@ -2814,6 +2814,12 @@ textarea.input {
   justify-content: center;
 }
 
+/* An app-style icon (its own background) fills the circle, cropped round */
+.quote__logo--fill {
+  padding: 0;
+  overflow: hidden;
+}
+
 .quote__initials {
   font-family: var(--fm-slab);
   font-size: 1.5rem;
