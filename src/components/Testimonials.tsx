@@ -6,7 +6,7 @@ import { anchors, proof } from "@/content";
 import { mutedClass } from "@/lib/copy";
 
 /**
- * 9 · Testimonials (#testimonials): three quote cards, each opening with a
+ * 9 · Testimonials (#testimonials): quote cards, two to a row, each opening with a
  * pink quote mark, with the client's logo in an 84px circle beside the name
  * (a swipeable gallery on phones, focusable so arrow keys scroll it).
  * A quote marked `clamp` doesn't set the row's height: it's cut to the other
@@ -50,6 +50,11 @@ export function Testimonials() {
                 </div>
                 <figcaption>
                   <div className="quote__logo">
+                    {!t.logo && t.initials && (
+                      <span className="quote__initials" aria-hidden="true">
+                        {t.initials}
+                      </span>
+                    )}
                     {t.logo && (
                       <div className="quote__logo-img">
                         <Image src={t.logo} alt="" fill sizes="52px" style={{ objectFit: "contain" }} />
@@ -58,7 +63,15 @@ export function Testimonials() {
                   </div>
                   <div>
                     <div className={["quote__name", muted].filter(Boolean).join(" ")}>{t.name}</div>
-                    <div className="quote__title">{t.title}</div>
+                    <div className="quote__title">
+                      {t.url ? (
+                        <a href={t.url} target="_blank" rel="noopener">
+                          {t.title}, {new URL(t.url).hostname}
+                        </a>
+                      ) : (
+                        t.title
+                      )}
+                    </div>
                   </div>
                 </figcaption>
               </figure>

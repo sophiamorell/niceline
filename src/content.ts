@@ -717,6 +717,14 @@ export const proof = {
       clamp: true,
     },
     {
+      quote: "Sophie was spectacular to work with: she\u2019s responsive, passionate, and creative. She listened to and then improved upon every idea I had, and really brought new energy and vision to my project. The site is orders of magnitude better than I ever imagined, and I\u2019ve received many genuine compliments from readers who were blown away by the design quality. I whole-heartedly recommend working with her!",
+      name: "Paddy Keelan",
+      title: "Author",
+      logo: null,
+      initials: "PK",
+      url: "https://paddykeelan.com/",
+    },
+    {
       quote: "Sophie turned our CRM with thousands of random contacts into a pipeline machine. We now have a documented ICP, a scored pipeline, and multiple campaigns that are giving our sales team leads to win.",
       name: "Holly O'Hare",
       title: "CEO, Shareable Forms",
@@ -728,7 +736,15 @@ export const proof = {
       title: "MondayBids.com",
       logo: "/images/clients/mondaybids.png",
     },
-  ] as { quote: string; name: string; title: string; logo: string | null; clamp?: boolean }[],
+  ] as {
+    quote: string;
+    name: string;
+    title: string;
+    logo: string | null;
+    initials?: string; // shown in the logo circle when there's no logo
+    url?: string; // links the title line
+    clamp?: boolean;
+  }[],
   status: "final" as CopyStatus,
 };
 
