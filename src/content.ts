@@ -708,6 +708,9 @@ export const proof = {
   // with a button to read the rest.
   readMore: "Read more",
   readLess: "Show less",
+  // The row scrolls sideways; on wider screens two arrow buttons by the heading move it a card at a time
+  prevLabel: "Previous testimonial",
+  nextLabel: "Next testimonial",
   testimonials: [
     {
       quote: "Sophie found me at a time when I was incredibly stressed and frustrated. Launching my own nursing practice was exciting, but I had absolutely no idea how to handle the marketing side of things. Sophie took me on as a client, and for four months, we met every single week. She invested so much time into educating me, helping me find the perfect words to describe my work, and setting up all the online tools required to promote my practice. I walked away from our sessions feeling completely at ease and energized about my business journey. Thanks to Sophie, I now have a beautiful website, an optimized Google Business profile, a solid social media strategy, and a fully professional business email and phone setup. I could never have accomplished this without her. If you are a local business owner looking for marketing support from a genuinely kind, honest human being, look no further than Sophie.",
@@ -720,8 +723,8 @@ export const proof = {
       quote: "Sophie was spectacular to work with: she\u2019s responsive, passionate, and creative. She listened to and then improved upon every idea I had, and really brought new energy and vision to my project. The site is orders of magnitude better than I ever imagined, and I\u2019ve received many genuine compliments from readers who were blown away by the design quality. I whole-heartedly recommend working with her!",
       name: "Paddy Keelan",
       title: "Author",
-      logo: null,
-      initials: "PK",
+      logo: "/images/clients/paddy-keelan.png",
+      logoFill: true,
       url: "https://paddykeelan.com/",
     },
     {
@@ -742,7 +745,8 @@ export const proof = {
     title: string;
     logo: string | null;
     initials?: string; // shown in the logo circle when there's no logo
-    url?: string; // links the title line
+    url?: string; // shown after the title as a link to the site
+    logoFill?: boolean; // an app-style icon that fills the circle edge to edge instead of sitting inset
     clamp?: boolean;
   }[],
   status: "final" as CopyStatus,
