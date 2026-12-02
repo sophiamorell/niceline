@@ -723,8 +723,7 @@ export const proof = {
       quote: "Sophie was spectacular to work with: she\u2019s responsive, passionate, and creative. She listened to and then improved upon every idea I had, and really brought new energy and vision to my project. The site is orders of magnitude better than I ever imagined, and I\u2019ve received many genuine compliments from readers who were blown away by the design quality. I whole-heartedly recommend working with her!",
       name: "Paddy Keelan",
       title: "Author",
-      logo: null,
-      initials: "PK",
+      logo: "/images/clients/paddy-keelan.png",
       url: "https://paddykeelan.com/",
     },
     {
@@ -745,7 +744,7 @@ export const proof = {
     title: string;
     logo: string | null;
     initials?: string; // shown in the logo circle when there's no logo
-    url?: string; // links the title line
+    url?: string; // shown after the title as a link to the site
     clamp?: boolean;
   }[],
   status: "final" as CopyStatus,

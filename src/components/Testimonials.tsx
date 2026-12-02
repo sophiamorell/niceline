@@ -113,12 +113,14 @@ export function Testimonials() {
                   <div>
                     <div className={["quote__name", muted].filter(Boolean).join(" ")}>{t.name}</div>
                     <div className="quote__title">
-                      {t.url ? (
-                        <a href={t.url} target="_blank" rel="noopener">
-                          {t.title}, {new URL(t.url).hostname}
-                        </a>
-                      ) : (
-                        t.title
+                      {t.title}
+                      {t.url && (
+                        <>
+                          ,{" "}
+                          <a href={t.url} target="_blank" rel="noopener">
+                            {new URL(t.url).hostname}
+                          </a>
+                        </>
                       )}
                     </div>
                   </div>
